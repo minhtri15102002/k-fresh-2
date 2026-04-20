@@ -13,7 +13,6 @@ const envFile = `.env.${Constants.ENV || 'qa'}`;
 console.log(`Loading environment variables from ${envFile}`);
 
 dotenv.config({ path: path.resolve(__dirname, 'profiles', envFile) });
-
 /**
  * See https://playwright.dev/docs/test-configuration.
  */
@@ -36,7 +35,6 @@ export default defineConfig({
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
-    headless: false,
   },
 
   /* Configure projects for major browsers */
